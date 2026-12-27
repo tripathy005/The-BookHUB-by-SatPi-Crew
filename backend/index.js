@@ -19,21 +19,25 @@ dotenv.config();
 const port=process.env.PORT ||4004;
 const URI=process.env.MONGODB_URI;
 
-// connect to db
-try {
-    mongoose.connect(URI)
-    console.log('Connected to MongoDB')
-} catch (error) {
-    console.error(error)
-    
-};
 //define routes
 app.use("/book", bookRoute)
 app.use("/user", userRoute)
 
+// Start accepting requests only after the database connection succeeds.
+try {
+    if (!URI) {
+        throw new Error('MONGODB_URI is missing from backend/.env');
+    }
 
-app.listen(port,()=>{
-    console.log(`express app run in port ${port}`)
-});
+    await mongoose.connect(URI);
+    console.log('Connected to MongoDB');
+
+    app.listen(port, () => {
+        console.log(`express app run in port ${port}`);
+    });
+} catch (error) {
+    console.error('Failed to connect to MongoDB:', error.message);
+    process.exitCode = 1;
+}
 
 
