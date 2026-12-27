@@ -1,0 +1,39 @@
+[
+	{
+		"id": 1,
+		"name": "SATYAPRAKASH TRIPATHY",
+		"linkedin": "https://www.linkedin.com/in/satyaprakash-tripathy-32b97b302/.",
+		"linkedinName": "satyaprakash-tripathy",
+		"github": "https://github.com/tripathy005",
+		"githubName": "tripathy005",
+		"image": "tri-avtr.svg"
+	},
+	{
+		"id": 2,
+		"name": "PIKU PATTANAYAK",
+		"linkedin": "https://www.linkedin.com/in/piku-pattanayak-338195345/",
+		"linkedinName": "piku-pattanayak",
+		"github": "https://github.com/piku5757h",
+		"githubName": "piku5757h",
+		"image": "piku-avtr.svg"
+	},
+	{
+		"id": 3,
+		"name": "SATYAJIT BEHERA",
+		"linkedin": "https://www.linkedin.com/in/bsatyajit003/",
+		"linkedinName": "bsatyajit003",
+		"github": "https://github.com/git-bsatyajit",
+		"githubName": "git-bsatyajit",
+		"image": "ani-avtr.svg"
+	},
+	{
+		"id": 4,
+		"name": "UMESH MAHARANA",
+		"linkedin": "https://www.linkedin.com/in/umesh-maharana-815a132b7/",
+		"linkedinName": "umesh-maharana",
+		"github": "https://github.com/hackerums",
+		"githubName": "hackerums",
+		"image": "uma-avtr.svg"
+	}
+	
+]

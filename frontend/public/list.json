@@ -1,0 +1,155 @@
+[
+	{
+		"id": 1,
+		"name": "Story Book",
+		"title": "A fascinating story for young readers.",
+		"price": 0,
+		"category": "Free",
+		"image": "prod.jpg",
+		"pdf_file":"demo.pdf"
+	},
+	{
+		"id": 2,
+		"name": "Music Book",
+		"title": "Explore the world of melodies and notes.",
+		"price": 0,
+		"category": "song",
+		"image": "prod.jpg",
+		"pdf_file": "demo.pdf"
+	},
+	{
+		"id": 3,
+		"name": "Horror Book",
+		"title": "Spine-chilling tales to keep you awake.",
+		"price": 0,
+		"category": "Horror",
+		"image": "prod.jpg",
+		"pdf_file":"demo.pdf"
+	},
+	{
+		"id": 4,
+		"name": "Adventure Book",
+		"title": "Embark on thrilling adventures and journeys.",
+		"price": 0,
+		"category": "Free",
+		"image": "prod.jpg",
+		"pdf_file":"demo.pdf"
+	},
+	{
+		"id": 5,
+		"name": "DareDevils Book",
+		"title": "Stories of brave and daring individuals.",
+		"price": 0,
+		"category": "horror",
+		"image": "prod.jpg",
+		"pdf_file":"demo.pdf"
+	},
+	{
+		"id": 6,
+		"name": "Romance Book",
+		"title": "Heartwarming tales of love and passion.",
+		"price": 0,
+		"category": "love",
+		"image": "prod.jpg",
+		"pdf_file":"demo.pdf"
+	},
+	{
+		"id": 7,
+		"name": "Thala Book",
+		"title": "A celebration of achievements and legacies.",
+		"price": 0,
+		"category": "Free",
+		"image": "prod.jpg",
+		"pdf_file":"demo.pdf"
+	},
+	{
+		"id": 8,
+		"name": "Manga Book",
+		"title": "Dive into the world of Japanese manga.",
+		"price": 0,
+		"category": "Free",
+		"image": "prod.jpg",
+		"pdf_file":"demo.pdf"
+	},
+	{
+		"id": 9,
+		"name": "Comedy Book",
+		"title": "Hilarious tales to brighten your day.",
+		"price": 0,
+		"category": "Free",
+		"image": "prod.jpg",
+		"pdf_file":"demo.pdf"
+	},
+	{
+		"id": 10,
+		"name": "World War II Book",
+		"title": "Unveiling stories from a significant era.",
+		"price": 0,
+		"category": "Free",
+		"image": "prod.jpg",
+		"pdf_file":"demo.pdf"
+	},
+	{
+		"id": 11,
+		"name": "Sigma Book",
+		"title": "Explore paths to self-improvement and success.",
+		"price": 0,
+		"category": "Free",
+		"image": "prod.jpg",
+		"pdf_file":"demo.pdf"
+	},
+	{
+		"id": 12,
+		"name": "Devote to God Book",
+		"title": "Discover spiritual devotion and faith journeys.",
+		"price": 0,
+		"category": "Free",
+		"image": "prod.jpg",
+		"pdf_file":"demo.pdf"
+	},
+	{
+		"id": 13,
+		"name": "Spiritual Book",
+		"title": "A guide to mindfulness and inner peace.",
+		"price": 0,
+		"category": "Free",
+		"image": "prod.jpg",
+		"pdf_file":"demo.pdf"
+	},
+	{
+		"id": 14,
+		"name": "Comic Book",
+		"title": "Vibrant and fun tales in comic format.",
+		"price": 0,
+		"category": "Free",
+		"image": "prod.jpg",
+		"pdf_file":"demo.pdf"
+	},
+	{
+		"id": 15,
+		"name": "Memes Book",
+		"title": "A hilarious journey into meme culture.",
+		"price": 0,
+		"category": "Free",
+		"image": "prod.jpg",
+		"pdf_file":"demo.pdf"
+	},
+	{
+		"id": 16,
+		"name": "Skin&care Book",
+		"title": "Unlock secrets to glowing and healthy skin.",
+		"price": 0,
+		"category": "Free",
+		"image": "prod.jpg",
+		"pdf_file":"demo.pdf"
+	},
+	{
+		"id": 16,
+		"name": "story Book",
+		"title": "Unlock secrets to glowing and healthy skin.",
+		"price": 0,
+		"category": "Free",
+		"image": "prod.jpg",
+		"pdf_file":"demo.pdf"
+	}
+]
